@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this calculator, please cite it as below."
+title: "Eval Sample Size Calculator"
+abstract: "A sample-size calculator for AI evals that accounts for grader mistakes (golden sets, human raters, LLM judges), for paired or separate question sets."
+type: software
+authors:
+  - family-names: Ranjan
+    given-names: Piyush
+    website: "https://piyushr1.github.io/"
+repository-code: "https://github.com/Piyushr1/eval-calculator"
+url: "https://piyushr1.github.io/eval-calculator/"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-06
+keywords:
+  - AI evaluation
+  - LLM evaluation
+  - LLM-as-a-judge
+  - sample size
+  - statistical power
+references:
+  - type: article
+    title: "Why your eval result is probably wrong: too few questions and a grader that makes mistakes"
+    authors:
+      - family-names: Ranjan
+        given-names: Piyush
+    url: "https://www.inferentia.in/p/eval-sample-size-and-grading-errors"
