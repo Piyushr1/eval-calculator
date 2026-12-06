@@ -3,6 +3,7 @@ message: "If you use this calculator, please cite it as below."
 title: "Eval Sample Size Calculator"
 abstract: "A sample-size calculator for AI evals that accounts for grader mistakes (golden sets, human raters, LLM judges), for paired or separate question sets."
 type: software
+doi: 10.5281/zenodo.24896007
 authors:
   - family-names: Ranjan
     given-names: Piyush

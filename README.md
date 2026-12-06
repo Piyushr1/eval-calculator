@@ -1,5 +1,7 @@
 # Eval Sample Size Calculator
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24896007.svg)](https://doi.org/10.5281/zenodo.24896007)
+
 **How many questions does your eval need?** A sample-size calculator for AI evals that accounts for grader mistakes.
 
 **Live tool:** https://piyushr1.github.io/eval-calculator/ (also on [Hugging Face Spaces](https://huggingface.co/spaces/piyush-41/eval-calculator))
@@ -36,6 +38,10 @@ Companion to the article [Why your eval result is probably wrong: too few questi
 ## Run locally
 
 It's a single static page with no build step. Open `index.html` in a browser.
+
+## Citation
+
+If you use this calculator, please cite it: Ranjan, P. *Eval Sample Size Calculator*. Zenodo. https://doi.org/10.5281/zenodo.24896007 (or use "Cite this repository" on GitHub).
 
 ## Author
 
