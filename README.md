@@ -2,7 +2,7 @@
 
 **How many questions does your eval need?** A sample-size calculator for AI evals that accounts for grader mistakes.
 
-**Live tool:** https://piyushr1.github.io/eval-calculator/
+**Live tool:** https://piyushr1.github.io/eval-calculator/ (also on [Hugging Face Spaces](https://huggingface.co/spaces/piyush-41/eval-calculator))
 
 [![How many questions does your eval need? 3,323 questions with a grader that's wrong 10% of the time, versus 870 with a perfect grader.](og-image.png)](https://piyushr1.github.io/eval-calculator/)
 
